@@ -21,3 +21,8 @@ This Tutorial is splitted into multiple Sections.
 - ### 2.3 [Editing the Sketch](https://github.com/REDDE4D/McLightning-Tutorial/wiki/2.3-Editing-the-Sketch)
 - ### 2.4 [Uploading the Sketch](https://github.com/REDDE4D/McLightning-Tutorial/wiki/2.4-Uploading-the-Sketch)
 - ### 2.5 [Uploading the Webfiles](https://github.com/REDDE4D/McLightning-Tutorial/wiki/2.5-Uploading-the-Webfiles)
+
+
+***
+
+## 3. [Finalizing]()
