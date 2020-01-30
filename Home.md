@@ -10,7 +10,7 @@ This Tutorial is splitted into multiple Sections.
 - ### 1.2 [Adding the required Libraries](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.2-Adding-required-Libraries)
 - ### 1.3 [Installing the CH341SER USB Driver](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.3-Installing-the-Driver)
 - ### 1.4 [Install Arduino ESP8266 filesystem uploader](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.4-Install-Arduino-ESP8266-filesystem-uploader)
-- ### 1.5 [Circut Setup](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.5-Setup-the-Circut)
+- ### 1.5 [Circuit Setup](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.5-Setup-the-Circuit)
 
 
 ***
