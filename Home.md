@@ -6,9 +6,9 @@ Please follow this Tutorial Step by Step to make sure, that all functions works 
 This Tutorial is splitted into multiple Sections.
 
 ## 1. Prerequirements
-- ### 1.1 Adding the Board Manager
-- ### 1.2 Adding the required Libraries
-- ### 1.3 Installing the CH341SER USB Driver
+- ### 1.1 [Adding the Board Manager](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.1-Adding-ESP8266-Board-Manager)
+- ### 1.2 [Adding the required Libraries](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.2-Adding-required-Libraries)
+- ### 1.3 [Installing the CH341SER USB Driver](https://github.com/REDDE4D/McLightning-Tutorial/wiki/1.3-Installing-the-Driver)
 
 
 ***
